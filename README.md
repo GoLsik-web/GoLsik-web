@@ -20,7 +20,7 @@
 ### `> projects`
 
 <p align="center">
-  <a href="https://github.com/GoLsik-web/songrequest"><img src="assets/card-songrequest.svg" width="49%" alt="songrequest"></a>
+  <a href="https://github.com/GoLsik-web/PlayCrowd"><img src="assets/card-playcrowd.svg" width="49%" alt="PlayCrowd"></a>
   <a href="https://github.com/GoLsik-web/songrequest-yandex"><img src="assets/card-songrequest-yandex.svg" width="49%" alt="songrequest-yandex"></a>
 </p>
 
